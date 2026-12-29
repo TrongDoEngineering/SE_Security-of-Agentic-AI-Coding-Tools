@@ -1,1 +1,1 @@
-# SE_Security-of-Agentic-Ai-Coding-Tools
+# SE_Security-of-Agentic-AI-Coding-Tools
